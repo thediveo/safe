@@ -33,5 +33,5 @@ Please see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Copyright and License
 
-`safe` is Copyright 2024, 2025 Harald Albrecht, and licensed under the Apache
+`safe` is Copyright 2024, 2026 Harald Albrecht, and licensed under the Apache
 License, Version 2.0.
